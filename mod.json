@@ -5,7 +5,7 @@
   "uuid": "b0a616e3-0b70-40c4-bebe-d348e81bb2c3",
   "name": "Blackout Development",
   "version": "1.0.0",
-  "author": "BLACK-XBERecomp contributors",
+  "author": "rydev",
   "description": "Developer controls for mission testing and movement.",
   "dependencies": [],
   "defaultEnabled": true
