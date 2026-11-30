@@ -7,5 +7,6 @@
   "version": "1.0.0",
   "author": "BLACK-XBERecomp contributors",
   "description": "Developer controls for mission testing and movement.",
-  "dependencies": []
+  "dependencies": [],
+  "defaultEnabled": true
 }
