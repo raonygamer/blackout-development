@@ -11,5 +11,5 @@ float Movement(float speed, float dt, float forward, float side, float vertical,
 constexpr mods::DebugControls s_Controls{Movement};
 }
 bool RegisterDebugControls(const blackout::ModAPI* api, const char*) {
-    return api->PublishService(api->Owner, "debug.controls.1", &s_Controls);
+    return api->publishService("debug.controls.1", &s_Controls);
 }
