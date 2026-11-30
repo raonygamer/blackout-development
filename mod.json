@@ -8,5 +8,6 @@
   "author": "rydev",
   "description": "Developer controls for mission testing and movement.",
   "dependencies": [],
-  "defaultEnabled": true
+  "defaultEnabled": true,
+  "requiresRestart": true
 }
